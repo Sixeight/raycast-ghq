@@ -1,0 +1,38 @@
+{
+  "name": "raycast-ghq",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "Sixeight",
+  "license": "MIT",
+  "title": "Ghq",
+  "description": "Browse ghq repositories and copy paths quickly",
+  "icon": "ghq-icon.png",
+  "platforms": [
+    "macOS"
+  ],
+  "categories": [
+    "Developer Tools"
+  ],
+  "commands": [
+    {
+      "name": "search-repositories",
+      "title": "Search Repositories",
+      "description": "List repositories managed by ghq",
+      "mode": "view"
+    }
+  ],
+  "scripts": {
+    "dev": "ray develop",
+    "build": "ray build",
+    "lint": "ray lint",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@raycast/api": "^1.102.0",
+    "react": "^19.1.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.0.8"
+  }
+}
